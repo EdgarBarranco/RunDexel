@@ -225,7 +225,7 @@ This project was the result of a request from a team working in a large institut
 I worked closely with the Linux administrators' patching team during the development of this application, and they are very pleased with the results. Patching window are now completed even faster than before because Rundeck allows them to run the patching process from a single job. With AAP, the patching process had to be performed in 3 steps.
 I had prior knowledge of PHP coding, and I wanted to put this experience to use. I am aware that PHP was probably not the best tool for the project, but I wanted something easy to use without the need for special tools, just a web browser.
 
-I will continue to follow up with the patching team and work with them if there are any changes needed, but so far, this project is working as expected without issues.
+I will continue following up with the patching team and work with them if there are any changes needed, but so far, this project is working as expected without issues.
 
 ---
 
